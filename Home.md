@@ -12,6 +12,7 @@ pip install plasmasds_fields
 * [[Installation]]: installing from PyPI, the development version, an editable install, and the example data
 * [[Usage examples]]: W7-X density maps, profiles, moving perturbations, HESEL output and plotting
 * [[Magnetic islands]]: how the island points of a Poincaré section are labelled
+* [[Functions]]: every public function and class, with its inputs, outputs and errors
 
 ## Package structure
 
